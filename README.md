@@ -52,7 +52,7 @@ Three entries of that record do not read across to the manuscript on their own:
 |---|---|
 | `k` | The number of graph-attention layers, written L_g in Supplementary Table 28, where its value is 5. It is not the number of direction-scale components, which is 3, nor the convolution branch count, which is 4. |
 | `cl_weight` | The outer factor of the backbone regularisation weight. The term it multiplies carries a further factor of 1e-4 inside the backbone, so the weight applied to the parameter norms is 1e-8, the value lambda_aux given in Supplementary Table 28. |
-| `fusion_mode`, `vlm_ablation` | `VLM-XA` selects cross-attention fusion between the graph and language pathways, which is the fusion the Methods describe. `no_attn` turns off the separate attention inside the virtual-mapping module, which the reported model does not use. The two settings act on different modules. |
+| `fusion_mode`, `vlm_ablation` | `VLM-XA` selects cross-attention fusion between the graph and language encoders, which is the fusion the Methods describe. `no_attn` turns off the separate attention inside the virtual-mapping module, which the reported model does not use. The two settings act on different modules. |
 
 One setting:
 

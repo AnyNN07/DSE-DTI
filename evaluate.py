@@ -148,7 +148,7 @@ def load_predictions(path, y_column="y", p_column="p1", u_column="u", fold=None)
     return tuple([row[key] for row in rows] for key in (y_column, p_column, u_column))
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Evaluate one DSE-DTI prediction set without loading a model or comparator.")
+    parser = argparse.ArgumentParser(description="Evaluate one DSE-DTI prediction set without loading a model or baseline.")
     parser.add_argument("--predictions", required=True)
     parser.add_argument("--output", required=True)
     parser.add_argument("--y-column", default="y")
